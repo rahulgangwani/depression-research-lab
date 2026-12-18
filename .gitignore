@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+lab/dist/
+
+# Third-party reference material used during development (not ours to redistribute)
+References/
+
+# Local editor / agent configuration
+.claude/
+lab/.claude/
+.vscode/
+.idea/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

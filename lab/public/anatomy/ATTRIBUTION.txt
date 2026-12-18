@@ -1,0 +1,16 @@
+Brain surface model (brain.bin / brain.json)
+
+These cerebral, cerebellar and brainstem surfaces were obtained from the Field & Fiber /
+Subthalamic Lab repository (References/field-and-fiber-main/dbs-learn/public/anatomy), which
+adapted them from the meshes distributed with Cortex Atlas (github.com/jeetblahiri/eeg-learn).
+Original sources: Human Atlas 3D head by Dannysyed (github.com/Dannysyed/human-atlas-face),
+derived from Z-Anatomy (z-anatomy.com) and BodyParts3D, (c) The Database Center for Life
+Science (DBCLS); head outline from "Infinite, 3D Head Scan" by Lee Perry-Smith
+(Infinite-Realities / Triplegangers), CC BY 3.0.
+
+Licence: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The file is redistributed unchanged. Coordinates are millimetres in an approximately MNI-like
+frame (x right, y anterior, z superior). The deep structures drawn in the Depression Lab are
+original schematic ellipsoids placed at rounded textbook coordinates: they are not an atlas.
