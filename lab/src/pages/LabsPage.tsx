@@ -101,7 +101,7 @@ export function BrainPage() {
       <header className="page-head">
         <h1>Brain explorer</h1>
         <p className="lede">
-          Nineteen regions and eight pathways on a real cortical surface. Pick a region for what it normally does, how it connects, what is reported in
+          Eighteen regions and eight pathways on a real cortical surface. Pick a region for what it normally does, how it connects, what is reported in
           depression, whether that evidence is correlational or causal, and how treatments are thought to reach it.
         </p>
         <Callout tone="warn" title="What this anatomy is and is not">

@@ -2067,11 +2067,57 @@ hr.sep {
   flex-wrap: wrap;
   margin: 20px 0 12px;
 }
-.hero-visual {
+.brain-preview {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 20px;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.brain-preview:hover,
+.brain-preview:focus-visible {
+  border-color: var(--accent);
+}
+.brain-preview:hover {
+  transform: translateY(-2px);
+}
+.brain-preview-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.brain-preview-head .kicker {
+  margin: 0;
+}
+.brain-preview-title {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.brain-preview-svg {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+}
+.brain-preview-label {
+  fill: var(--ink-2);
+  font-size: 12px;
+  font-family: inherit;
+}
+.brain-preview-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 .stats {
   display: grid;

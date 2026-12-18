@@ -4,7 +4,6 @@ import { useProgress } from '../app/progress'
 import { Evidence, Panel, Ring } from '../ui/primitives'
 import { EVIDENCE_META } from '../ui/primitives'
 import type { EvidenceLevel } from '../data/types'
-import { BrainExplorerLazy } from '../labs/BrainExplorerLazy'
 
 interface Counts {
   modules: number
@@ -91,12 +90,7 @@ export function HomePage() {
             .
           </p>
         </div>
-        <div className="hero-visual">
-          <BrainExplorerLazy focus={['sgacc', 'amygdala', 'hippocampus', 'dlpfc']} compact />
-          <button className="btn small ghost" onClick={() => navigate('/brain')}>
-            Open the 3D brain explorer →
-          </button>
-        </div>
+        <BrainPreviewCard />
       </section>
 
       <section className="stats">
@@ -178,5 +172,69 @@ export function HomePage() {
         </Panel>
       </section>
     </main>
+  )
+}
+
+/** Regions marked on the homepage preview. Positions are schematic, not atlas coordinates. */
+const PREVIEW_REGIONS = [
+  { id: 'dlPFC', x: 96, y: 92, color: 'var(--s1)', dx: -8, anchor: 'end' },
+  { id: 'sgACC', x: 128, y: 150, color: 'var(--s5)', dx: -8, anchor: 'end' },
+  { id: 'NAcc', x: 150, y: 172, color: 'var(--s3)', dx: -8, anchor: 'end' },
+  { id: 'Amygdala', x: 178, y: 196, color: 'var(--s6)', dx: -8, anchor: 'end' },
+  { id: 'Hippocampus', x: 222, y: 188, color: 'var(--s2)', dx: 10, anchor: 'start' },
+  { id: 'Raphe', x: 262, y: 214, color: 'var(--violet)', dx: 10, anchor: 'start' },
+] as const
+
+/**
+ * The full explorer needs more room than half the hero can give it, so the
+ * homepage shows a lightweight schematic that opens the explorer on its own page.
+ */
+function BrainPreviewCard() {
+  return (
+    <button className="brain-preview" onClick={() => navigate('/brain')} aria-label="Open the interactive 3D brain explorer">
+      <span className="brain-preview-head">
+        <span className="kicker">Interactive 3D brain explorer</span>
+        <span className="brain-preview-title">Rotate the brain, isolate structures and trace the circuits implicated in depression</span>
+      </span>
+      <svg viewBox="0 0 400 270" className="brain-preview-svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="bp-glow" cx="45%" cy="45%" r="60%">
+            <stop offset="0%" stopColor="rgba(95,212,200,0.16)" />
+            <stop offset="100%" stopColor="rgba(95,212,200,0.02)" />
+          </radialGradient>
+        </defs>
+        <path
+          d="M70 150 C52 108 72 58 122 40 C168 22 226 24 270 42 C318 62 348 100 344 146 C341 176 322 194 296 200 C288 214 272 222 254 220 L262 252 L244 254 L236 222 C214 226 196 222 182 214 C158 212 132 206 112 196 C90 186 76 170 70 150 Z"
+          fill="url(#bp-glow)"
+          stroke="var(--line-2)"
+          strokeWidth="1.5"
+        />
+        <path d="M300 200 C318 206 334 200 340 186" fill="none" stroke="var(--line-2)" strokeWidth="1.2" />
+        {[
+          'M110 70 C130 84 128 104 112 118',
+          'M160 44 C170 70 160 92 168 112',
+          'M214 38 C206 62 222 82 212 104',
+          'M262 50 C252 74 270 92 262 116',
+          'M308 80 C292 98 310 118 300 138',
+          'M118 130 C150 120 200 118 250 130',
+        ].map((d) => (
+          <path key={d} d={d} fill="none" stroke="var(--line)" strokeWidth="1" />
+        ))}
+        <path d="M128 150 C150 150 172 172 178 196 M150 172 C190 150 232 168 222 188 M222 188 C240 200 254 208 262 214" fill="none" stroke="var(--accent)" strokeOpacity="0.45" strokeWidth="1.4" strokeDasharray="4 4" />
+        {PREVIEW_REGIONS.map((r) => (
+          <g key={r.id}>
+            <circle cx={r.x} cy={r.y} r="11" fill={r.color} opacity="0.18" />
+            <circle cx={r.x} cy={r.y} r="5" fill={r.color} />
+            <text x={r.x + r.dx} y={r.y + 4} textAnchor={r.anchor} className="brain-preview-label">
+              {r.id}
+            </text>
+          </g>
+        ))}
+      </svg>
+      <span className="brain-preview-foot">
+        <span className="tiny muted">Schematic preview — positions approximate. 18 structures, 8 circuits, evidence overlays.</span>
+        <span className="btn primary small">Open the explorer →</span>
+      </span>
+    </button>
   )
 }
