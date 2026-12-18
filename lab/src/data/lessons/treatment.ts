@@ -42,6 +42,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
         html: 'Both statements are correct, drawn from overlapping evidence, and the apparent conflict between them is the whole debate. Cipriani and colleagues pooled 522 trials with over 116,000 participants; odds ratios against placebo ranged from about 1.37 to 2.13. Kirsch and colleagues, using data including unpublished FDA submissions, found the mean difference small and larger in more severe depression — mostly because placebo response was lower there, not because drug response was higher.',
       },
       {
+        kind: 'figure',
+        figure: 'drug-placebo',
+        caption: 'Where the ≈ 2-point difference sits, and two very different distributions that would both produce it.',
+      },
+      {
         kind: 'hypotheses',
         items: [
           {
@@ -152,6 +157,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
         html: 'Meyer and colleagues measured this directly with PET. The dose–occupancy relationship is hyperbolic: it rises steeply at low doses and flattens well below the top of the licensed range. Doubling a standard dose moves occupancy by a few percentage points while roughly doubling exposure to side effects — which is why dose–response analyses find benefit plateauing near the low end of the licensed range.',
       },
       {
+        kind: 'figure',
+        figure: 'occupancy-curve',
+        caption: 'Why doubling a dose adds little transporter occupancy, and the gap between the chemical change and the clinical one.',
+      },
+      {
         kind: 'levels',
         title: 'Why onset takes weeks',
         levels: {
@@ -246,6 +256,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
           advanced:
             'Field strength falls approximately exponentially with distance from the coil, and the rate of decay depends on coil geometry. A figure-of-eight coil is focal with rapid decay; H-coils reach deeper with a much larger stimulated volume. The trade-off is a consequence of electromagnetism rather than engineering: any field configuration that reaches deeper structures from outside the head necessarily deposits more energy in superficial tissue en route. Theta-burst protocols borrow patterns from hippocampal plasticity research, where bursts at theta frequency induce LTP efficiently; whether prefrontal cortex responds like motor cortex to those patterns is assumed rather than demonstrated.',
         },
+      },
+      {
+        kind: 'figure',
+        figure: 'stimulation-depth',
+        caption: 'The depth–focality trade-off, how a shallow coil reaches a deep target through a network, and what the THREE-D trial did and did not show.',
       },
       {
         kind: 'claim',
@@ -361,6 +376,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
         html: 'Deep brain stimulation has the opposite profile: an elegant rationale, striking early results and negative randomised trials. Mayberg and colleagues reported sustained response in four of six patients with subcallosal cingulate stimulation in 2005. The randomised sham-controlled BROADEN trial was stopped early for futility at six months — response rates around 20% active versus 17% sham. Ventral capsule/ventral striatum trials have also been negative or inconclusive.',
       },
       {
+        kind: 'figure',
+        figure: 'ect-dbs',
+        caption: 'How the DBS response rate changed once a sham control was added, set against the ECT evidence and its central trade-off.',
+      },
+      {
         kind: 'hypotheses',
         items: [
           {
@@ -456,6 +476,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
         ],
       },
       {
+        kind: 'figure',
+        figure: 'therapy-map',
+        caption: 'Each therapy names a different target; the outcomes are broadly similar, which is why common factors remain a live explanation.',
+      },
+      {
         kind: 'claim',
         claim: {
           text: 'The main psychotherapies for depression produce broadly similar outcomes.',
@@ -541,6 +566,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
       {
         kind: 'p',
         html: 'Goodwin and colleagues randomised 233 participants across three doses. The 25 mg arm had a response rate of about 37% at three weeks against 18% for the 1 mg comparator. The difference was no longer clearly significant at twelve weeks, and suicidal ideation and self-injurious behaviour were reported in all three arms.',
+      },
+      {
+        kind: 'figure',
+        figure: 'psilocybin-trial',
+        caption: 'The largest psilocybin trial in numbers, and the three things the headline figure leaves out.',
       },
       {
         kind: 'callout',
@@ -645,6 +675,11 @@ export const TREATMENT_LESSONS: Lesson[] = [
           'Response varies, and nobody can predict it. No biomarker, no scan, no genetic test currently selects a treatment.',
           'Most biomarkers are not clinically validated. Not one for depression is.',
         ],
+      },
+      {
+        kind: 'figure',
+        figure: 'interacting-mechanisms',
+        caption: 'Mechanisms named across the course, drawn as one interacting system rather than competing explanations.',
       },
       {
         kind: 'callout',

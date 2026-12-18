@@ -38,6 +38,11 @@ export const FOUNDATION_LESSONS: Lesson[] = [
         ],
       },
       {
+        kind: 'figure',
+        figure: 'dsm-criteria',
+        caption: 'The nine criteria and the rule that combines them. Because any five qualify, two people can share a diagnosis and only one symptom.',
+      },
+      {
         kind: 'callout',
         tone: 'warn',
         title: 'Notice what is absent from that list',
@@ -186,6 +191,11 @@ export const FOUNDATION_LESSONS: Lesson[] = [
         html: 'People move between presentations across episodes, and even within one episode. A person with melancholic features this year may have atypical features in their next episode. That instability is one of the strongest arguments against treating subtypes as separate diseases, and one of the reasons subtype-targeted biomarker studies keep disappointing.',
       },
       {
+        kind: 'figure',
+        figure: 'course-patterns',
+        caption: 'Three courses of illness, drawn schematically. The same person can show different specifier features in different episodes.',
+      },
+      {
         kind: 'p',
         html: 'Severity is almost always measured with a rating scale: the Hamilton Rating Scale for Depression (clinician-rated, 17 or more items), the Montgomery–Åsberg scale, or self-reports such as the PHQ-9 or the Beck Depression Inventory. They correlate well enough with one another to be treated as interchangeable in practice, and they are not interchangeable in what they weight.',
       },
@@ -272,6 +282,11 @@ export const FOUNDATION_LESSONS: Lesson[] = [
       {
         kind: 'p',
         html: 'Work through the brain explorer alongside this lesson. Every region named here is selectable there, with its normal function, its connections, the depression findings, and an explicit statement of what kind of evidence those findings rest on.',
+      },
+      {
+        kind: 'figure',
+        figure: 'regions-evidence',
+        caption: 'Where each region sits, coloured by the kind of evidence linking it to depression. Most of the map is correlational.',
       },
       {
         kind: 'table',
@@ -393,6 +408,11 @@ export const FOUNDATION_LESSONS: Lesson[] = [
           advanced:
             'The BOLD signal is a composite of cerebral blood flow, blood volume and oxygen consumption, so it is sensitive to vascular factors unrelated to neuronal firing: caffeine, blood pressure medication, arterial CO₂ and age all affect it. Connectivity estimates are further shaped by preprocessing — global signal regression, motion scrubbing, bandpass filtering — in ways that can reverse the sign of a result. The field responded with standardised pipelines and preregistration, but the published record still contains a large body of work from before these were routine.',
         },
+      },
+      {
+        kind: 'figure',
+        figure: 'connectivity',
+        caption: 'Functional connectivity is a correlation between two signals over time. A direct connection, a shared input and a shared artefact all produce one.',
       },
       {
         kind: 'p',
@@ -628,6 +648,11 @@ export const FOUNDATION_LESSONS: Lesson[] = [
       {
         kind: 'p',
         html: 'Berman and colleagues reported this in a small crossover study in 2000; Zarate and colleagues replicated it in a randomised placebo-controlled crossover trial in 2006. The effect is large, it appears within hours rather than weeks, and it occurs in people who have not responded to multiple conventional treatments. It also fades: most people relapse within one to two weeks of a single infusion, which is why maintenance strategies and the esketamine nasal formulation exist.',
+      },
+      {
+        kind: 'figure',
+        figure: 'ketamine-mechanism',
+        caption: 'The proposed route from NMDA receptor blockade to new synapses, and the time course after a single infusion.',
       },
       {
         kind: 'levels',

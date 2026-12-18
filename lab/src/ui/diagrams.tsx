@@ -5,6 +5,11 @@
  * questions put pins on.
  */
 
+import { AdversityKindling, ConnectivityFigure, CoursePatterns, DsmCriteria, KetamineMechanism, NeurogenesisDispute, RegionsEvidence, StressSpines } from './figures/foundations'
+import { CrpDistribution, EpigeneticMarks, GwasGrowth, Immunometabolic, TwoProcess } from './figures/systems'
+import { AnhedoniaRpe, BiomarkerEffects, CognitiveLoop, DesignVsEffect, OptimismGap, PpvIcons, PreventionTiers } from './figures/mind'
+import { DrugPlacebo, EctDbs, InteractingMechanisms, OccupancyCurve, PsilocybinTrial, StimulationDepth, TherapyMap, ThresholdAndSex, TrdPathway } from './figures/treatment'
+
 const C = {
   stroke: 'var(--line)',
   text: 'var(--ink)',
@@ -241,6 +246,36 @@ const DIAGRAMS: Record<string, (p: { labels: boolean }) => React.ReactElement> =
   'hpa-axis': HpaAxis,
   'serotonin-pathway': SerotoninPathway,
   'kynurenine-pathway': KynureninePathway,
+  // Lecture figures: drawn once, with labels always shown.
+  'dsm-criteria': DsmCriteria,
+  'course-patterns': CoursePatterns,
+  'regions-evidence': RegionsEvidence,
+  connectivity: ConnectivityFigure,
+  'ketamine-mechanism': KetamineMechanism,
+  'stress-spines': StressSpines,
+  'neurogenesis-dispute': NeurogenesisDispute,
+  'adversity-kindling': AdversityKindling,
+  'crp-distribution': CrpDistribution,
+  'gwas-growth': GwasGrowth,
+  'two-process': TwoProcess,
+  immunometabolic: Immunometabolic,
+  'epigenetic-marks': EpigeneticMarks,
+  'cognitive-loop': CognitiveLoop,
+  'anhedonia-rpe': AnhedoniaRpe,
+  'ppv-icons': PpvIcons,
+  'biomarker-effects': BiomarkerEffects,
+  'optimism-gap': OptimismGap,
+  'prevention-tiers': PreventionTiers,
+  'design-vs-effect': DesignVsEffect,
+  'drug-placebo': DrugPlacebo,
+  'occupancy-curve': OccupancyCurve,
+  'stimulation-depth': StimulationDepth,
+  'ect-dbs': EctDbs,
+  'therapy-map': TherapyMap,
+  'psilocybin-trial': PsilocybinTrial,
+  'interacting-mechanisms': InteractingMechanisms,
+  'threshold-and-sex': ThresholdAndSex,
+  'trd-pathway': TrdPathway,
 }
 
 export function Figure({ name, caption }: { name: string; caption?: string }) {

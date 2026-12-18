@@ -95,6 +95,23 @@ const unusedQuestions = [...questionIds].filter((q) => ![...lessonRefs.values()]
 if (unusedQuestions.length) notes.push(`${unusedQuestions.length} question(s) not referenced by any lesson: ${unusedQuestions.join(', ')}`)
 
 /* ---- lab ids ---- */
+// ---- Figures: every figure a lesson or question names must be registered, and every lecture should have one.
+const diagramsSrc = read('ui/diagrams.tsx')
+const registryBody = diagramsSrc.slice(diagramsSrc.indexOf('const DIAGRAMS'), diagramsSrc.indexOf('export function Figure'))
+const figureNames = new Set([...registryBody.matchAll(/^\s*'?([a-z0-9-]+)'?: [A-Z]\w*,$/gm)].map((m) => m[1]))
+if (figureNames.size < 3) problems.push('Could not parse the figure registry in ui/diagrams.tsx.')
+for (const f of [...lessonFiles, ...questionFiles]) {
+  for (const m of read(f).matchAll(/(?:figure|diagram): '([a-z0-9-]+)'/g)) {
+    if (!figureNames.has(m[1])) problems.push(`${f} names an unregistered figure: ${m[1]}`)
+  }
+}
+for (const f of lessonFiles) {
+  const src = read(f)
+  for (const m of src.matchAll(/\n    id: '([a-z0-9-]+)',[\s\S]*?\n    lecture: \[([\s\S]*?)\n    \],/g)) {
+    if (!/kind: 'figure'/.test(m[2])) notes.push(`Lesson ${m[1]} has no figure in its visual lecture.`)
+  }
+}
+
 const registrySrc = read('labs/registry.tsx')
 const labIds = new Set()
 for (const m of registrySrc.matchAll(/\n\s{4}id: '([a-z0-9-]+)',\n\s{4}title:/g)) labIds.add(m[1])

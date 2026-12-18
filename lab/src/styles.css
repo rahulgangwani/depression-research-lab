@@ -18,6 +18,8 @@
   --faint: #5d6a86;
 
   --accent: #5fd4c8;
+  --ink-dim: var(--muted);
+  --warn: var(--amber);
   --accent-soft: rgba(95, 212, 200, 0.12);
   --violet: #a597ff;
   --violet-soft: rgba(165, 151, 255, 0.13);

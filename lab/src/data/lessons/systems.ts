@@ -32,6 +32,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
         },
       },
       {
+        kind: 'figure',
+        figure: 'stress-spines',
+        caption: 'What chronic stress does to dendrites in rodents, region by region, and the BDNF signalling cascade the neurotrophic hypothesis rests on.',
+      },
+      {
         kind: 'claim',
         claim: {
           text: 'Chronic stress reduces dendritic branching and spine density in rodent hippocampus and prefrontal cortex, and these changes are at least partly reversible.',
@@ -142,6 +147,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
         html: 'It showed that in mice, in those behavioural tests, the drug effect required neurogenesis. It did not show that reduced neurogenesis causes depression, that the behavioural tests model depression, or that any of this transfers to humans. Each of those is a separate claim needing separate evidence.',
       },
       {
+        kind: 'figure',
+        figure: 'neurogenesis-dispute',
+        caption: 'A causal result in mice, then two 2018 human studies reaching opposite conclusions with overlapping methods.',
+      },
+      {
         kind: 'hypotheses',
         items: [
           {
@@ -220,6 +230,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
           advanced:
             'Mineralocorticoid receptors have roughly tenfold higher affinity than glucocorticoid receptors, so they are substantially occupied at basal levels and set the tone of the system, while glucocorticoid receptors are recruited at stress levels and drive negative feedback. Feedback operates on at least three timescales: rapid non-genomic membrane effects within minutes, intermediate genomic effects over hours, and slow effects on receptor expression over days. Chronic exposure downregulates hippocampal glucocorticoid receptors, which weakens feedback — a mechanism that is self-reinforcing, since weaker feedback means more exposure.',
         },
+      },
+      {
+        kind: 'figure',
+        figure: 'hpa-axis',
+        caption: 'The hypothalamic–pituitary–adrenal axis and its negative feedback loop. In some people with depression the feedback works less well.',
       },
       {
         kind: 'claim',
@@ -335,6 +350,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
         },
       },
       {
+        kind: 'figure',
+        figure: 'adversity-kindling',
+        caption: 'A candidate mechanism from rat studies, and the kindling pattern: life stress predicts each successive episode less strongly.',
+      },
+      {
         kind: 'callout',
         tone: 'warn',
         title: 'What adversity research cannot do easily',
@@ -403,6 +423,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
       {
         kind: 'p',
         html: 'Dowlati and colleagues\' meta-analysis established elevated IL-6 and TNF-α in depression. Osimo and colleagues later quantified the clinically relevant version of the question: roughly a quarter of people with depression have CRP above 3 mg/L, the threshold used for low-grade inflammation, compared with a smaller proportion of controls. So the better statement is not "depression is inflammatory" but "a substantial minority of people with depression have measurable low-grade inflammation".',
+      },
+      {
+        kind: 'figure',
+        figure: 'crp-distribution',
+        caption: 'Most people with depression do not have raised CRP. About a quarter do — and those signals have several routes into the brain.',
       },
       {
         kind: 'table',
@@ -635,6 +660,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
         caption: 'The biology did not change across this table. The sample sizes did.',
       },
       {
+        kind: 'figure',
+        figure: 'gwas-growth',
+        caption: 'The gap between twin and SNP heritability, and how discovered loci tracked sample size rather than any change in the biology.',
+      },
+      {
         kind: 'p',
         html: 'Individual effects are tiny: odds ratios of roughly 1.02 to 1.05 per allele. No single variant is necessary, sufficient, or clinically informative. What the aggregate findings do show is biologically interesting — enrichment of genes expressed in prefrontal and anterior cingulate cortex, in synaptic and neurodevelopmental processes, and substantial genetic correlation with anxiety, neuroticism and other psychiatric conditions.',
       },
@@ -711,6 +741,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
           advanced:
             'The suprachiasmatic nucleus is entrained chiefly by light reaching intrinsically photosensitive retinal ganglion cells expressing melanopsin, which are most sensitive to short-wavelength light and respond to irradiance rather than to pattern. The phase-response curve describes how the direction and magnitude of the phase shift depend on when light arrives relative to the core body temperature minimum: light in the hours before the minimum delays the clock, light after it advances the clock, and light in the middle of the subjective day does very little. Melatonin has a roughly inverse phase-response curve, which is why its timing matters more than its dose.',
         },
+      },
+      {
+        kind: 'figure',
+        figure: 'two-process',
+        caption: 'Sleep pressure and the circadian clock over two days. On the second night the dashed line shows what a night of sleep deprivation does to sleep pressure.',
       },
       {
         kind: 'claim',
@@ -814,6 +849,11 @@ export const SYSTEMS_LESSONS: Lesson[] = [
       {
         kind: 'p',
         html: 'Lamers and colleagues applied latent-class analysis to the Netherlands Study of Depression and Anxiety and recovered classes corresponding roughly to melancholic and atypical presentations, with the atypical class showing higher BMI, CRP, IL-6, triglycerides and insulin. Milaneschi and colleagues developed the immunometabolic account and the genetic evidence for shared liability with metabolic traits.',
+      },
+      {
+        kind: 'figure',
+        figure: 'immunometabolic',
+        caption: 'Depression and metabolic disease each predict the other, and the association concentrates in atypical presentations.',
       },
       {
         kind: 'callout',

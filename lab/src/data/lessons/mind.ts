@@ -24,6 +24,11 @@ export const MIND_LESSONS: Lesson[] = [
         html: 'Beck proposed that depression is maintained by negative beliefs about the self, the world and the future — the negative triad — operating through schemas that bias how information is attended to, interpreted and remembered. The model was formulated clinically and generated a treatment before it generated mechanistic evidence, which is unusual and consequential.',
       },
       {
+        kind: 'figure',
+        figure: 'cognitive-loop',
+        caption: 'The negative triad biases what is noticed, how it is read and what is remembered; low mood then seems to confirm the beliefs.',
+      },
+      {
         kind: 'claim',
         claim: {
           text: 'Depression is associated with biases in attention, interpretation and memory favouring negative material.',
@@ -170,6 +175,11 @@ export const MIND_LESSONS: Lesson[] = [
         html: 'Schultz and colleagues recorded midbrain dopamine neurons in monkeys. A fully predicted reward produces no burst. The burst migrates backward to the earliest cue predicting the reward. An expected reward that fails to arrive produces a pause below baseline. So the neuron reports surprise, not enjoyment — and the popular description of dopamine as the pleasure chemical contradicts rather than simplifies the finding.',
       },
       {
+        kind: 'figure',
+        figure: 'anhedonia-rpe',
+        caption: 'Three separable things anhedonia could be, and what dopamine neurons actually signal: surprise, not pleasure.',
+      },
+      {
         kind: 'callout',
         tone: 'violet',
         title: 'What that implies for anhedonia',
@@ -257,6 +267,11 @@ export const MIND_LESSONS: Lesson[] = [
           advanced:
             'For a normally distributed marker with equal variances, the maximum achievable area under the ROC curve is Φ(d/√2), where d is Cohen\'s d. A d of 0.3 — typical for inflammatory markers in depression — gives a maximum AUC of about 0.58, barely above chance. A d of 1.0 gives about 0.76, which is still a poor diagnostic test. Reaching an AUC of 0.90 requires a d of about 1.8, which does not exist anywhere in the depression biomarker literature. This is why the gap between "statistically significant group difference" and "clinically useful test" is not a matter of refinement but of orders of magnitude.',
         },
+      },
+      {
+        kind: 'figure',
+        figure: 'ppv-icons',
+        caption: 'The worked example from the arithmetic above, drawn as 100 people. The test does not change; only how common the condition is.',
       },
       {
         kind: 'claim',
@@ -362,6 +377,11 @@ export const MIND_LESSONS: Lesson[] = [
         caption: 'Effect sizes are approximate, taken from the meta-analyses cited in each marker record in the biomarker lab.',
       },
       {
+        kind: 'figure',
+        figure: 'biomarker-effects',
+        caption: 'Every candidate with a pooled effect size, and the best diagnostic accuracy that effect size could ever allow.',
+      },
+      {
         kind: 'callout',
         tone: 'warn',
         title: 'Notice the pattern',
@@ -446,6 +466,11 @@ export const MIND_LESSONS: Lesson[] = [
         tone: 'violet',
         title: 'The case to study: biotypes',
         html: 'Drysdale and colleagues reported in 2017 that resting-state functional connectivity clustered patients into four biotypes with distinct symptom profiles and differential TMS response, classifying individuals with accuracies in the eighties. Dinga and colleagues reanalysed the same data in 2019, applying stricter cluster-validation criteria and testing whether the clusters were separable from a single continuous distribution. They were not. The original finding has not been independently replicated.',
+      },
+      {
+        kind: 'figure',
+        figure: 'optimism-gap',
+        caption: 'Why internally validated accuracy overstates real-world accuracy, and the biotypes finding as a worked case.',
       },
       {
         kind: 'p',
@@ -543,6 +568,11 @@ export const MIND_LESSONS: Lesson[] = [
         },
       },
       {
+        kind: 'figure',
+        figure: 'prevention-tiers',
+        caption: 'Who each kind of prevention reaches, what the best-evidenced programmes achieve, and which risk factors could even in principle be changed.',
+      },
+      {
         kind: 'p',
         html: 'That is a real effect from randomised trials, and it is modest. It is also the only intervention category in this entire course that reduces the number of people who become depressed rather than treating those who already are. For a condition with this prevalence, a 21% reduction in incidence is a large absolute number of people.',
       },
@@ -638,6 +668,11 @@ export const MIND_LESSONS: Lesson[] = [
         tone: 'warn',
         title: 'Why low confidence, given 218 trials?',
         html: 'Because quantity does not fix structural bias. Participants know whether they are exercising; so do the people rating them. Control groups are usually waitlist or usual care, which control for nothing except the passage of time. Many trials are small, few preregistered, and publication bias in this literature is well documented. Trials with active, time-matched, attention-matched comparators produce substantially smaller effects.',
+      },
+      {
+        kind: 'figure',
+        figure: 'design-vs-effect',
+        caption: 'The stronger the comparison group, the smaller the apparent effect — the pattern behind a low-confidence rating despite 218 trials.',
       },
       {
         kind: 'p',

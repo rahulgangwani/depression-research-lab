@@ -59,6 +59,11 @@ export const SUPPLEMENTARY_LESSONS: Lesson[] = [
         },
       },
       {
+        kind: 'figure',
+        figure: 'threshold-and-sex',
+        caption: 'The diagnostic threshold is a cut through a continuum, and the sex difference has a shape across the lifespan.',
+      },
+      {
         kind: 'table',
         head: ['Life stage', 'What changes', 'Why it matters'],
         rows: [
@@ -213,6 +218,11 @@ export const SUPPLEMENTARY_LESSONS: Lesson[] = [
         },
       },
       {
+        kind: 'figure',
+        figure: 'epigenetic-marks',
+        caption: 'How marks change access to genes, the rat study that made this a psychiatric topic, and the three leaps between it and claims about people.',
+      },
+      {
         kind: 'callout',
         tone: 'warn',
         title: 'The step where it goes wrong',
@@ -331,6 +341,11 @@ export const SUPPLEMENTARY_LESSONS: Lesson[] = [
         tone: 'warn',
         title: 'Pseudo-resistance comes first',
         html: 'Before accepting the label: was the dose adequate and taken for long enough; was it actually taken; is there an undiagnosed bipolar diathesis, which changes everything about what to offer; is there an untreated anxiety disorder, substance use, or sleep disorder; is there an unrecognised medical contributor such as thyroid disease; and is something in the person\'s life maintaining the episode that no drug addresses? A substantial fraction of apparent resistance resolves at this step.',
+      },
+      {
+        kind: 'figure',
+        figure: 'trd-pathway',
+        caption: 'Before the label: the pseudo-resistance checks. After it: the options, ordered by strength of evidence.',
       },
       {
         kind: 'p',
